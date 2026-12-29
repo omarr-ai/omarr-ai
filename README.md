@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Omar 👋</h1>
 
-<p align="center"><b>AI researcher from Jordan. I mix art and code.</b></p>
+<p align="center"><b>Self-taught AI researcher from Jordan. I mix art and code.</b></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Inter&size=24&duration=3000&pause=800&color=5B9BFF&center=true&vCenter=true&width=620&lines=Researching+self-improving+AI;CTO+at+Buttafly;Developer+behind+Sinna;Using+AI+to+solve+real+problems" alt="Researching self-improving AI. CTO at Buttafly. Developer behind Sinna. Using AI to solve real problems.">
