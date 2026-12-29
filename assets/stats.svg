@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="Buttafly and Sinna together: 2,491 commits, more than 575,000 lines of application code and more than 4,300 automated test cases." font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1000" height="190" rx="12" fill="#191919"/>
+<text x="167" y="85" font-size="44" font-weight="700" text-anchor="middle" fill="#efefef">2,491</text><text x="167" y="120" font-size="17" text-anchor="middle" fill="#338ced">Commits</text><text x="167" y="146" font-size="13" text-anchor="middle" fill="#9c9c9c">April 23 to December 23, 2026</text>
+<text x="500" y="85" font-size="44" font-weight="700" text-anchor="middle" fill="#efefef">575,000+</text><text x="500" y="120" font-size="17" text-anchor="middle" fill="#338ced">Lines of application code</text><text x="500" y="146" font-size="13" text-anchor="middle" fill="#9c9c9c">Without tests</text>
+<line x1="333" x2="333" y1="40" y2="150" stroke="#333333"/>
+<text x="833" y="85" font-size="44" font-weight="700" text-anchor="middle" fill="#efefef">4,300+</text><text x="833" y="120" font-size="17" text-anchor="middle" fill="#338ced">Automated test cases</text><text x="833" y="146" font-size="13" text-anchor="middle" fill="#9c9c9c">Across both products</text>
+<line x1="667" x2="667" y1="40" y2="150" stroke="#333333"/>
+</svg>
