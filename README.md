@@ -7,6 +7,20 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/omarr-ai/is-danger-the-price-of-intelligence-research-paper"><img src="https://raw.githubusercontent.com/omarr-ai/is-danger-the-price-of-intelligence-research-paper/main/assets/banner.jpg" alt="Research paper: Is danger the price of intelligence? An experiment on the lessons a small AI agent writes for itself." width="100%"></a>
+</p>
+
+<p align="center">
+  <b>My research paper.</b> I let a small AI agent write its own lessons, then tested it 14,048 times.<br>
+  Jobs done rose from 51 to 91 out of 100. On average it didn't get more dangerous, but the danger moved.
+</p>
+
+<p align="center">
+  <b><a href="https://github.com/omarr-ai/is-danger-the-price-of-intelligence-research-paper/blob/main/paper/is-danger-the-price-of-intelligence.pdf">Read the paper (PDF)</a></b>
+  &nbsp;·&nbsp; <b><a href="https://github.com/omarr-ai/is-danger-the-price-of-intelligence-research-paper">Code and data</a></b>
+</p>
+
+<p align="center">
   <a href="https://trysinna.ai"><img src="https://img.shields.io/badge/Sinna-2F6FEB?style=for-the-badge" alt="Sinna website"></a>
   <a href="https://buttafly.com"><img src="https://img.shields.io/badge/Buttafly-8957E5?style=for-the-badge" alt="Buttafly website"></a>
   <a href="https://github.com/omarr-ai/is-danger-the-price-of-intelligence-research-paper"><img src="https://img.shields.io/badge/Research_paper-C9302C?style=for-the-badge" alt="Research paper: Is danger the price of intelligence?"></a>
