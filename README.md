@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://trysinna.ai"><img src="https://img.shields.io/badge/Sinna-2F6FEB?style=for-the-badge" alt="Sinna website"></a>
   <a href="https://buttafly.com"><img src="https://img.shields.io/badge/Buttafly-8957E5?style=for-the-badge" alt="Buttafly website"></a>
-  <a href="https://github.com/omarr-ai/is-danger-the-price-of-intelligence"><img src="https://img.shields.io/badge/Research_paper-C9302C?style=for-the-badge" alt="Research paper: Is danger the price of intelligence?"></a>
+  <a href="https://github.com/omarr-ai/is-danger-the-price-of-intelligence-research-paper"><img src="https://img.shields.io/badge/Research_paper-C9302C?style=for-the-badge" alt="Research paper: Is danger the price of intelligence?"></a>
 </p>
 
 ## 🧠 My focus: self-improving AI
@@ -68,7 +68,7 @@ My current project is one part of that: an AI agent that improves by updating it
 
 | Project | What it is | My role |
 |---|---|---|
-| **[Is danger the price of intelligence?](https://github.com/omarr-ai/is-danger-the-price-of-intelligence)** | Research paper with code and data: do the lessons that make an AI agent better also make it more dangerous? | Author |
+| **[Is danger the price of intelligence?](https://github.com/omarr-ai/is-danger-the-price-of-intelligence-research-paper)** | Research paper with code and data: do the lessons that make an AI agent better also make it more dangerous? | Author |
 | **[Buttafly](https://github.com/omarr-ai/buttafly-engineering)** | A social app for events with an AI assistant, coming soon to iOS and Android | CTO. I built the whole app. |
 | **[Sinna](https://github.com/omarr-ai/sinna-engineering)** | An AI platform for marketing | Developer, responsible for all of its development |
 | **[Open Voice](https://github.com/omarr-ai/open-voice)** | Open-source voice dictation and notes for the desktop, with cloud or local AI models | Creator |
