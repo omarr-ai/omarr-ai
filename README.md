@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://trysinna.ai"><img src="https://img.shields.io/badge/Sinna-2F6FEB?style=for-the-badge" alt="Sinna website"></a>
   <a href="https://buttafly.com"><img src="https://img.shields.io/badge/Buttafly-8957E5?style=for-the-badge" alt="Buttafly website"></a>
-  <a href="https://www.agencycocoon.com"><img src="https://img.shields.io/badge/Cocoon-C9302C?style=for-the-badge" alt="Cocoon website"></a>
+  <a href="https://github.com/omarr-ai/is-danger-the-price-of-intelligence"><img src="https://img.shields.io/badge/Research_paper-C9302C?style=for-the-badge" alt="Research paper: Is danger the price of intelligence?"></a>
 </p>
 
 ## 🧠 My focus: self-improving AI
